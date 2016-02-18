@@ -1,6 +1,3 @@
-code JS :  
-
-
 window.addEventListener("load", function(e){
 	
 	var descentList = document.getElementById("descentList");
@@ -61,25 +58,5 @@ window.addEventListener("load", function(e){
 
 descentList.onchange = function(){descentChange()};
 personList.onchange = function(){personChange()};
-
-
-
-
-
-// document.addEventListener("click", function(e){
-
-// 	if(select.selectedIndex == 0 && select2.selectedIndex == 0){
-// 		console.log("test1");
-// 	}else if(select.selectedIndex == 1 && select2.selectedIndex == 1){
-// 		console.log("test2");
-// 	}else if(select.selectedIndex == 2 && select2.selectedIndex == 2){
-// 		console.log("test3");
-// 	}
-
-// }, false);
-	
-
-
-
 
 }, false);
